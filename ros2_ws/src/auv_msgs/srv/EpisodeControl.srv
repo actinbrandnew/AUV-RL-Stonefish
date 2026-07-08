@@ -1,0 +1,12 @@
+# Episode控制服务
+# 用于训练节点控制仿真节点的episode
+
+# 请求
+string command                 # "reset", "set_target"
+float64 target_depth           # 目标深度（仅set_target使用，单位：m）
+
+---
+
+# 响应
+bool success                   # 是否成功
+string message                 # 返回信息

@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.eggs/
+
+# ROS2
+log/
+build/
+install/
+*.log
+
+# 训练数据和模型
+src/auv_training/models/checkpoint_*/
+src/auv_training/models/ddpg_*/
+src/auv_training/tensorboard/
+tensorboard/
+src/auv_training/plot/
+*.pkl
+*.zip
+
+# 测试数据
+**/TestData/*.csv
+**/TestData/*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 临时文件
+*.tmp
+temp_*
+
+# Paper_Zotero (文献资料)
+Paper_Zotero/

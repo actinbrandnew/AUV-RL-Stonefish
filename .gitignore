@@ -1,0 +1,48 @@
+# Build artifacts
+build/
+install/
+log/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ROS / training artifacts
+models/
+plot/
+tensorboard/
+*.pkl
+*.zip
+*.pt
+*.pth
+*.onnx
+*.bag
+*.db3
+
+# Generated experiment data
+**/TestData/
+**/reward_log_*.csv
+**/events.out.tfevents.*
+
+# Local IDE / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Temporary files
+*.tmp
+temp_*
+debug_*
+*.bak*
+
+# Reference PDFs and local paper image source folder
+Paper_Zotero/
+论文/图片/
